@@ -169,9 +169,7 @@ This satellite image classification system can be applied to:
 - Sandler, M., et al. "MobileNetV2: Inverted Residuals and Linear Bottlenecks" (MobileNet)
 - Xie, S., et al. "Aggregated Residual Transformations for Deep Neural Networks" (ResNeXt)
 
-## 👤 Author
 
-Machine Learning Engineer & Computer Vision Researcher
 
 ---
 
